@@ -3,7 +3,7 @@ import Header from './components/Header.vue'
 import Main from './components/Main.vue'
 import Footer from './components/Footer.vue'
 import Cookies from './components/Cookies.vue';
-import { useHead } from '@vueuse/head';
+import { useHead } from '@unhead/vue';
 
 export default {
   components: {

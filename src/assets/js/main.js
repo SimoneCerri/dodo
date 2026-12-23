@@ -1,7 +1,7 @@
 import { createApp } from 'vue'
 
 /* ### VUE META ### */
-import { createHead } from '@vueuse/head';
+import { createHead } from '@unhead/vue/client';
 
 /* ### CSS-LINK ### */
 import '../style/style.css'
